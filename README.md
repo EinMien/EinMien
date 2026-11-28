@@ -2,19 +2,20 @@
 
 # EinMien
 
-**Embedded Systems · Robotics · Bare-Metal Firmware**
+**Robotics Engineer · Embedded C Developer · Mechatronics M.Sc.**
 
-*Building low-level firmware, real-time control systems, sensor fusion pipelines, and Python tooling.*
+*Big fan of flowers, trains, and all things that fly.*
 
 </div>
 
 ---
 
-### What I Work On
+### About Me
 
-- **Embedded & Bare-Metal** — Custom executives, microcontroller firmware (RP2040 / RP2350, AVR), USB & serial interfaces
-- **Robotics & Control** — Autonomous robots, LiDAR bridging, AHRS / quaternion orientation estimation, motor control
-- **Tooling & Automation** — Python utilities, bots, and telemetry / logging workflows
+- **Education** — B.Sc. in Robotics · Currently pursuing an M.Sc. in **Advanced Mechatronics Systems**
+- **Robotics & Leadership** — Member of **Team TOR (Team Oradea Robotics)** · **Technical Mentor & Head of IT** at **Robotics Club Oradea**
+- **Embedded & Bare-Metal** — Low-level C/C++ firmware, custom executives, RP2040 / RP2350 & AVR microcontrollers, sensor fusion (AHRS), LiDAR, and motor control
+- **Backend & Automation** — Develop and maintain a custom **Discord moderation bot** in Python, alongside telemetry and logging tools
 
 ---
 
@@ -27,6 +28,7 @@
   <img src="https://img.shields.io/badge/CMake-0d1117?style=for-the-badge&logo=cmake&logoColor=064F8C" alt="CMake" />
   <img src="https://img.shields.io/badge/Raspberry_Pi_Pico-0d1117?style=for-the-badge&logo=raspberrypi&logoColor=A22846" alt="Raspberry Pi Pico" />
   <img src="https://img.shields.io/badge/AVR-0d1117?style=for-the-badge&logo=microchip&logoColor=ED1C24" alt="AVR" />
+  <img src="https://img.shields.io/badge/Discord_Bots-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord Bots" />
   <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
 </p>
 
