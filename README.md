@@ -31,12 +31,11 @@
 
 - **MatchLog: a power-fail-safe, encrypted match recorder for competition robots** (RP2350). One core logs at 1 kHz and never blocks. The other bit-packs, encrypts (ChaCha20-Poly1305) and writes a flash ring, then exports each round to a USB stick or over Wi-Fi. **200 random power cuts, 0 failures, ≤ 140 ms lost per cut.**
 - **JeremyBot: anti-scam moderation for Discord** (Python). Perceptual hashing and OCR catch scam images, GIFs and videos even when re-encoded or altered. It runs on a self-built 3-node cluster with zero-downtime rolling deploys, ~70 ms handovers and quorum-checked failover. Remote OCR workers cut a 40-image flood's p95 from 41 s to 11 s. Serves 6 servers (largest ~15k members), Discord-verified.
+- **Found a silent multicore-safety bug in PlatformIO's Raspberry Pi platform, now fixed upstream.** `flash_safe_execute()` didn't pause the other core and `malloc` had no cross-core lock, so dual-core firmware froze or corrupted its heap within a second. Root-caused it and reproduced it on 4 boards (RP2040, RP2350A, RP2350B) in [platform-raspberrypi#128](https://github.com/maxgerhardt/platform-raspberrypi/issues/128); hardware-tested the maintainer's fix ([#131](https://github.com/maxgerhardt/platform-raspberrypi/pull/131), merged).
 - **5× faster USB host writes** (59 → 313 KB/s) by patching Pico-PIO-USB to send bulk transfers back to back within a USB frame.
 - **Maintainer of Team TOR's embedded library collection**: versioned releases, compatibility and hardware-resource records, CI build checks.
 
-<!-- After acceptance:
-- **ICEMES 2027 (IEEE):** "<paper title>" — <one line>.
--->
+
 
 ---
 
