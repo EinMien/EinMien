@@ -22,8 +22,21 @@
 
 - **Education** — B.Sc. in Robotics · Currently pursuing an M.Sc. in **Advanced Mechatronic Systems**
 - **Robotics & Leadership** — Member of **Team TOR (Team Oradea Robotics)** · **Technical Mentor & Head of IT** at **Robotics Club Oradea**
-- **Embedded & Bare-Metal** — Low-level C/C++ firmware, custom executives, RP2040 / RP2350 & AVR microcontrollers, sensor fusion (AHRS), LiDAR, and motor control
-- **Backend & Automation** — Develop and maintain a custom **Discord moderation bot** in Python, alongside telemetry and logging tools
+- **Embedded & Bare-Metal** — Low-level C/C++ firmware and bare-metal schedulers on RP2040 / RP2350 & AVR: dual-core designs, flash and USB drivers, sensor fusion (AHRS), LiDAR, and motor control
+- **Backend & Automation** — Develop and run **JeremyBot**, a clustered anti-scam Discord moderation bot in Python, alongside telemetry and logging tools
+
+---
+
+### Highlights
+
+- **MatchLog: a power-fail-safe, encrypted match recorder for competition robots** (RP2350). One core logs at 1 kHz and never blocks. The other bit-packs, encrypts (ChaCha20-Poly1305) and writes a flash ring, then exports each round to a USB stick or over Wi-Fi. **200 random power cuts, 0 failures, ≤ 140 ms lost per cut.**
+- **JeremyBot: anti-scam moderation for Discord** (Python). Perceptual hashing and OCR catch scam images, GIFs and videos even when re-encoded or altered. It runs on a self-built 3-node cluster with zero-downtime rolling deploys, ~70 ms handovers and quorum-checked failover. Remote OCR workers cut a 40-image flood's p95 from 41 s to 11 s. Serves 6 servers (largest ~15k members), Discord-verified.
+- **5× faster USB host writes** (59 → 313 KB/s) by patching Pico-PIO-USB to send bulk transfers back to back within a USB frame.
+- **Maintainer of Team TOR's embedded library collection**: versioned releases, compatibility and hardware-resource records, CI build checks.
+
+<!-- After acceptance:
+- **ICEMES 2027 (IEEE):** "<paper title>" — <one line>.
+-->
 
 ---
 
@@ -33,8 +46,10 @@
   <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC" alt="C" />
   <img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
   <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/PlatformIO-0d1117?style=for-the-badge&logo=platformio&logoColor=F5822A" alt="PlatformIO" />
+  <img src="https://img.shields.io/badge/Pico_SDK-0d1117?style=for-the-badge&logo=raspberrypi&logoColor=A22846" alt="Pico SDK" />
   <img src="https://img.shields.io/badge/CMake-0d1117?style=for-the-badge&logo=cmake&logoColor=064F8C" alt="CMake" />
-  <img src="https://img.shields.io/badge/Raspberry_Pi_Pico-0d1117?style=for-the-badge&logo=raspberrypi&logoColor=A22846" alt="Raspberry Pi Pico" />
+  <img src="https://img.shields.io/badge/RP2040_/_RP2350-0d1117?style=for-the-badge&logo=raspberrypi&logoColor=A22846" alt="RP2040 / RP2350" />
   <img src="https://img.shields.io/badge/AVR-0d1117?style=for-the-badge&logo=microchip&logoColor=ED1C24" alt="AVR" />
   <img src="https://img.shields.io/badge/Discord_Bots-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord Bots" />
   <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
