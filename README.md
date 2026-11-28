@@ -6,7 +6,9 @@
 
 *Big fan of flowers, trains, and all things that fly.*
 
-🇱🇧 Lebanese · 📍 Oradea, Romania
+<p>
+  <img src="https://flagcdn.com/w20/lb.png" width="18" alt="Lebanon" /> Lebanese · 📍 Oradea, Romania
+</p>
 
 <p>
   <img src="https://img.shields.io/badge/Discord-einmien-0d1117?style=flat-square&logo=discord&logoColor=5865F2&labelColor=161b22" alt="Discord: einmien" />
