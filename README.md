@@ -12,7 +12,7 @@
 
 ### About Me
 
-- **Education** — B.Sc. in Robotics · Currently pursuing an M.Sc. in **Advanced Mechatronics Systems**
+- **Education** — B.Sc. in Robotics · Currently pursuing an M.Sc. in **Advanced Mechatronic Systems**
 - **Robotics & Leadership** — Member of **Team TOR (Team Oradea Robotics)** · **Technical Mentor & Head of IT** at **Robotics Club Oradea**
 - **Embedded & Bare-Metal** — Low-level C/C++ firmware, custom executives, RP2040 / RP2350 & AVR microcontrollers, sensor fusion (AHRS), LiDAR, and motor control
 - **Backend & Automation** — Develop and maintain a custom **Discord moderation bot** in Python, alongside telemetry and logging tools
