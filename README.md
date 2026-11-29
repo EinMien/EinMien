@@ -59,6 +59,10 @@
 ### GitHub Stats
 
 <p align="center">
-  <img height="195" src="https://github-stats-extended.vercel.app/api?username=EinMien&show_icons=true&include_all_commits=true&theme=dark_github" alt="EinMien's GitHub Stats" />
-  <img height="195" src="https://github-stats-extended.vercel.app/api/top-langs?username=EinMien&langs_count=4&theme=dark_github" alt="Top Languages" />
+  <a href="https://github-stats-extended.vercel.app/api?username=EinMien&include_all_commits=true&theme=dark_github">
+    <img height="195" src="https://github-stats-extended.vercel.app/api?username=EinMien&include_all_commits=true&theme=dark_github" alt="GitHub Stats" />
+  </a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=EinMien&langs_count=4&theme=dark_github">
+    <img height="195" src="https://github-stats-extended.vercel.app/api/top-langs?username=EinMien&langs_count=4&theme=dark_github" alt="Top Languages" />
+  </a>
 </p>
